@@ -1,1 +1,0 @@
-# ixic-blog-dist
